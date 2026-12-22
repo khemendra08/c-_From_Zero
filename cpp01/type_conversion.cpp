@@ -27,7 +27,7 @@ int main() {
     // Explicit conversion from double to int
     int sum = (int)x + 1;
     cout << sum << "\n";
-    
+
 
 
     return 0;
